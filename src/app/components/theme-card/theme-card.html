@@ -1,0 +1,21 @@
+<div class="card">
+    <div class="card-header">
+        <h1>Settings</h1>
+        <div class="toggle" (click)="themeChange.emit()">
+            <div class="toggle-circle" [class.active]="theme() === 'dark'"></div>
+        </div>
+    </div>
+    <div class="card-body">
+        <div class="mini-card">
+            <p>Componente filho</p>
+            <span>Tema recebido via input: {{ theme() }}</span>
+        </div>
+        <div class="mini-card">
+            <p>Preferência salva</p>
+            <div style="display: flex; align-items: center; gap: 6px;">
+                <div class="green-dot"></div>
+                <span>localStorage: {{ getThemeFromLocalStorage() }}</span>
+            </div>
+        </div>
+    </div>
+</div>

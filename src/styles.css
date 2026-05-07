@@ -1,1 +1,23 @@
 /* You can add global styles to this file, and also import other style files */
+body.light {
+    background-color: #f6f8fc;
+    color: #1a1a1a;
+}
+
+body.dark {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+}
+
+body.dark .card{
+    background: #2d2d50;
+    color: #e0e0e0;
+}
+
+body.dark .toggle {
+    background: #5f54d1;
+}
+
+body.dark .mini-card {
+    background: #43436e;
+}
